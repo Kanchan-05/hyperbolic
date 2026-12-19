@@ -9,11 +9,7 @@ For a fresh environment, install PyCBC and the Python extension from the
 TEOBResumS `v1.1.2-Dali` checkout (`python -m pip install ../teobresums/Python`)
 first.
 
-To enable the plugin, clone this repository and 
-
-``` 
-pip install .
-```
+To enable the plugin, clone this repository and `pip install .`
 
 Open [test_waveform.ipynb](test_waveform.ipynb) with the hyperbolic environment selected as the Jupyter kernel to plot both polarizations. Install `ipykernel` in that environment if needed.
 
