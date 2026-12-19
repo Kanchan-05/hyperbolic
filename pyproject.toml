@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hyperbolic"
+version = "0.1.0"
+description = "PyCBC waveforms for hyperbolic encounters with TEOBResumS"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pycbc", "teobresums"]
+
+[tool.setuptools]
+packages = ["hyperbolic"]
+
+[project.entry-points."pycbc.waveform.td"]
+hyperbolic = "hyperbolic.gen_waveform:hyperbolic_waveform_td"
+
+[project.entry-points."pycbc.waveform.fd"]
+hyperbolic = "hyperbolic.gen_waveform:hyperbolic_waveform_fd"
