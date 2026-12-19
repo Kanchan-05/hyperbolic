@@ -8,9 +8,7 @@ spins. Both PyCBC waveform interfaces use the approximant `hyperbolic`.
 From this directory, with the existing PyCBC and TEOBResumS Dali
 environment active, run
 
-```sh
-conda activate hyperbolic
-python -m pip install --no-build-isolation -e .
+```pip install .
 ```
 
 Open [test_waveform.ipynb](test_waveform.ipynb) with the hyperbolic environment selected as the Jupyter kernel to plot both polarizations. Install `ipykernel` in that environment if needed.
