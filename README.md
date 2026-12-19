@@ -11,7 +11,8 @@ first.
 
 To enable the plugin, clone this repository and 
 
-``` pip install .
+``` 
+pip install .
 ```
 
 Open [test_waveform.ipynb](test_waveform.ipynb) with the hyperbolic environment selected as the Jupyter kernel to plot both polarizations. Install `ipykernel` in that environment if needed.
