@@ -6,9 +6,11 @@ build-backend = "setuptools.build_meta"
 name = "hyperbolic"
 version = "0.1.0"
 description = "PyCBC waveforms for hyperbolic encounters with TEOBResumS"
+author = 'Kanchan Soni, Saqlain Afrooz',
+author_email = 'ksoni@ifae.es, safroz@ifae.es',
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = ["numpy", "pycbc", "teobresums"]
+dependencies = ["pycbc", "teobresums"]
 
 [tool.setuptools]
 packages = ["hyperbolic"]
