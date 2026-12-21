@@ -1,7 +1,12 @@
 # hyperbolic
 
-A PyCBC plugin for incoming hyperbolic black-hole encounters with aligned
-spins. Both PyCBC waveform interfaces use the approximant `hyperbolic`.
+A PyCBC waveform plugin for generating gravitational waveforms from 
+hyperbolic encounters of binary black holes with aligned spins using 
+[TEOBResumS](https://github.com/teobresums/teobresums).
+
+The plugin supports both time-domain (TD) and frequency-domain (FD) 
+waveform generation through the standard PyCBC waveform interfaces 
+using the approximant `hyperbolic`.
 
 ## Installation
 
